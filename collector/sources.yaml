@@ -1,0 +1,769 @@
+# Publications the collector visits each morning.
+#
+# Fields
+#   id           stable identifier, used in the app and in saved data
+#   name         publication name as shown in the app
+#   url          homepage or section page that lists the newest pieces
+#   category     top-level subject category
+#   subcategory  finer subject, used when a category grows large (optional)
+#   discovery    pages | youtube (default: pages: read the site's own pages)
+#   status       active | archived (archived sources feed the Time Machine)
+#   note         short status note shown for archived sources (optional)
+#   logo         URL of the publication's logo, used once permission is in place (optional)
+
+sources:
+  - id: aeon
+    name: "Aeon"
+    url: https://aeon.co
+    category: "Ideas & philosophy"
+    subcategory: "Philosophy & culture"
+
+  - id: psyche
+    name: "Psyche"
+    url: https://psyche.co
+    category: "Ideas & philosophy"
+    subcategory: "Philosophy & culture"
+
+  - id: noema
+    name: "Noema"
+    url: https://noemamag.com
+    category: "Ideas & philosophy"
+    subcategory: "Philosophy & culture"
+
+  - id: the-marginalian
+    name: "The Marginalian"
+    url: https://themarginalian.org
+    category: "Ideas & philosophy"
+    subcategory: "Philosophy & culture"
+
+  - id: przekr-j
+    name: "Przekrój"
+    url: https://przekroj.org
+    category: "Ideas & philosophy"
+    subcategory: "Philosophy & culture"
+
+  - id: the-point
+    name: "The Point"
+    url: https://thepointmag.com
+    category: "Ideas & philosophy"
+    subcategory: "Philosophy & culture"
+
+  - id: the-hedgehog-review
+    name: "The Hedgehog Review"
+    url: https://hedgehogreview.com
+    category: "Ideas & philosophy"
+    subcategory: "Philosophy & culture"
+
+  - id: works-in-progress
+    name: "Works in Progress"
+    url: https://worksinprogress.co
+    category: "Ideas & philosophy"
+    subcategory: "Progress, tech, & policy"
+
+  - id: asterisk
+    name: "Asterisk"
+    url: https://asteriskmag.com
+    category: "Ideas & philosophy"
+    subcategory: "Progress, tech, & policy"
+
+  - id: liberties
+    name: "Liberties"
+    url: https://libertiesjournal.com
+    category: "Ideas & philosophy"
+    subcategory: "Philosophy & culture"
+
+  - id: the-new-atlantis
+    name: "The New Atlantis"
+    url: https://thenewatlantis.com
+    category: "Ideas & philosophy"
+    subcategory: "Progress, tech, & policy"
+
+  - id: comment
+    name: "Comment"
+    url: https://comment.org
+    category: "Ideas & philosophy"
+    subcategory: "Philosophy & culture"
+
+  - id: plough
+    name: "Plough"
+    url: https://plough.com
+    category: "Ideas & philosophy"
+    subcategory: "Philosophy & culture"
+
+  - id: engelsberg-ideas
+    name: "Engelsberg Ideas"
+    url: https://engelsbergideas.com
+    category: "Ideas & philosophy"
+    subcategory: "Progress, tech, & policy"
+
+  - id: palladium
+    name: "Palladium"
+    url: https://palladiummag.com
+    category: "Ideas & philosophy"
+    subcategory: "Progress, tech, & policy"
+
+  - id: philosophy-now
+    name: "Philosophy Now"
+    url: https://philosophynow.org
+    category: "Ideas & philosophy"
+    subcategory: "Philosophy & culture"
+
+  - id: long-now-ideas
+    name: "Long Now Ideas"
+    url: https://longnow.org/ideas
+    category: "Ideas & philosophy"
+    subcategory: "Progress, tech, & policy"
+
+  - id: damn-interesting
+    name: "Damn Interesting"
+    url: https://damninteresting.com
+    category: "Ideas & philosophy"
+    subcategory: "Philosophy & culture"
+
+  - id: the-mit-press-reader
+    name: "The MIT Press Reader"
+    url: https://thereader.mitpress.mit.edu
+    category: "Ideas & philosophy"
+    subcategory: "Philosophy & culture"
+
+  - id: nautilus
+    name: "Nautilus"
+    url: https://nautil.us
+    category: "Science & technology"
+
+  - id: quanta-magazine
+    name: "Quanta Magazine"
+    url: https://quantamagazine.org
+    category: "Science & technology"
+
+  - id: knowable-magazine
+    name: "Knowable Magazine"
+    url: https://knowablemagazine.org
+    category: "Science & technology"
+
+  - id: undark
+    name: "Undark"
+    url: https://undark.org
+    category: "Science & technology"
+
+  - id: rest-of-world
+    name: "Rest of World"
+    url: https://restofworld.org
+    category: "Science & technology"
+
+  - id: issues-in-science-and-technology
+    name: "Issues in Science and Technology"
+    url: https://issues.org
+    category: "Science & technology"
+
+  - id: distillations
+    name: "Distillations"
+    url: https://sciencehistory.org/stories
+    category: "Science & technology"
+
+  - id: the-transmitter
+    name: "The Transmitter"
+    url: https://thetransmitter.org
+    category: "Science & technology"
+
+  - id: logic
+    name: "Logic(s)"
+    url: https://logicmag.io
+    category: "Science & technology"
+    status: archived
+    note: "Likely paused — unclear since 2025"
+
+  - id: edge
+    name: "Edge"
+    url: https://edge.org
+    category: "Science & technology"
+
+  - id: emergence-magazine
+    name: "Emergence Magazine"
+    url: https://emergencemagazine.org
+    category: "Nature & environment"
+
+  - id: orion
+    name: "Orion"
+    url: https://orionmagazine.org
+    category: "Nature & environment"
+
+  - id: atmos
+    name: "Atmos"
+    url: https://atmos.earth
+    category: "Nature & environment"
+
+  - id: biographic
+    name: "bioGraphic"
+    url: https://biographic.com
+    category: "Nature & environment"
+
+  - id: yale-environment-360
+    name: "Yale Environment 360"
+    url: https://e360.yale.edu
+    category: "Nature & environment"
+
+  - id: the-revelator
+    name: "The Revelator"
+    url: https://therevelator.org
+    category: "Nature & environment"
+
+  - id: mongabay-india
+    name: "Mongabay India"
+    url: https://india.mongabay.com
+    category: "Nature & environment"
+
+  - id: dark-mountain
+    name: "Dark Mountain"
+    url: https://dark-mountain.net
+    category: "Nature & environment"
+
+  - id: terrain-org
+    name: "Terrain.org"
+    url: https://terrain.org
+    category: "Nature & environment"
+
+  - id: hakai-magazine
+    name: "Hakai Magazine"
+    url: https://hakaimagazine.com
+    category: "Nature & environment"
+    status: archived
+    note: "Closed Dec 2024"
+
+  - id: public-domain-review
+    name: "Public Domain Review"
+    url: https://publicdomainreview.org
+    category: "History & archives"
+
+  - id: lapham-s-quarterly
+    name: "Lapham's Quarterly"
+    url: https://laphamsquarterly.org
+    category: "History & archives"
+
+  - id: jstor-daily
+    name: "JSTOR Daily"
+    url: https://daily.jstor.org
+    category: "History & archives"
+
+  - id: history-today
+    name: "History Today"
+    url: https://historytoday.com
+    category: "History & archives"
+
+  - id: antigone
+    name: "Antigone"
+    url: https://antigonejournal.com
+    category: "History & archives"
+
+  - id: cabinet
+    name: "Cabinet"
+    url: https://cabinetmagazine.org
+    category: "History & archives"
+
+  - id: sapiens
+    name: "SAPIENS"
+    url: https://sapiens.org
+    category: "History & archives"
+    status: archived
+    note: "Closed 2025"
+
+  - id: la-review-of-books
+    name: "LA Review of Books"
+    url: https://lareviewofbooks.org
+    category: "Literature & books"
+    subcategory: "Reviews & criticism"
+
+  - id: the-paris-review
+    name: "The Paris Review"
+    url: https://theparisreview.org
+    category: "Literature & books"
+    subcategory: "Literary magazines"
+
+  - id: london-review-of-books
+    name: "London Review of Books"
+    url: https://lrb.co.uk
+    category: "Literature & books"
+    subcategory: "Reviews & criticism"
+
+  - id: the-new-york-review-of-books
+    name: "The New York Review of Books"
+    url: https://nybooks.com
+    category: "Literature & books"
+    subcategory: "Reviews & criticism"
+
+  - id: times-literary-supplement
+    name: "Times Literary Supplement"
+    url: https://the-tls.com
+    category: "Literature & books"
+    subcategory: "Reviews & criticism"
+
+  - id: literary-review
+    name: "Literary Review"
+    url: https://literaryreview.co.uk
+    category: "Literature & books"
+    subcategory: "Reviews & criticism"
+
+  - id: granta
+    name: "Granta"
+    url: https://granta.com
+    category: "Literature & books"
+    subcategory: "Literary magazines"
+
+  - id: n-1
+    name: "n+1"
+    url: https://nplusonemag.com
+    category: "Literature & books"
+    subcategory: "Literary magazines"
+
+  - id: the-believer
+    name: "The Believer"
+    url: https://thebeliever.net
+    category: "Literature & books"
+    subcategory: "Literary magazines"
+
+  - id: public-books
+    name: "Public Books"
+    url: https://publicbooks.org
+    category: "Literature & books"
+    subcategory: "Reviews & criticism"
+
+  - id: the-baffler
+    name: "The Baffler"
+    url: https://thebaffler.com
+    category: "Literature & books"
+    subcategory: "Reviews & criticism"
+
+  - id: guernica
+    name: "Guernica"
+    url: https://guernicamag.com
+    category: "Literature & books"
+    subcategory: "Literary magazines"
+
+  - id: words-without-borders
+    name: "Words Without Borders"
+    url: https://wordswithoutborders.org
+    category: "Literature & books"
+    subcategory: "Literary magazines"
+
+  - id: asymptote
+    name: "Asymptote"
+    url: https://asymptotejournal.com
+    category: "Literature & books"
+    subcategory: "Literary magazines"
+
+  - id: the-white-review
+    name: "The White Review"
+    url: https://thewhitereview.org
+    category: "Literature & books"
+    subcategory: "Literary magazines"
+
+  - id: electric-literature
+    name: "Electric Literature"
+    url: https://electricliterature.com
+    category: "Literature & books"
+    subcategory: "Reviews & criticism"
+
+  - id: literary-hub
+    name: "Literary Hub"
+    url: https://lithub.com
+    category: "Literature & books"
+    subcategory: "Reviews & criticism"
+
+  - id: the-millions
+    name: "The Millions"
+    url: https://themillions.com
+    category: "Literature & books"
+    status: archived
+    note: "On hiatus since 2025"
+
+  - id: places-journal
+    name: "Places Journal"
+    url: https://placesjournal.org
+    category: "Arts, design, & architecture"
+
+  - id: e-flux-journal
+    name: "e-flux Journal"
+    url: https://e-flux.com/journal
+    category: "Arts, design, & architecture"
+
+  - id: aperture
+    name: "Aperture"
+    url: https://aperture.org/editorial
+    category: "Arts, design, & architecture"
+
+  - id: magnum-photos
+    name: "Magnum Photos"
+    url: https://magnumphotos.com/theory-and-practice
+    category: "Arts, design, & architecture"
+
+  - id: aiga-eye-on-design
+    name: "AIGA Eye on Design"
+    url: https://eyeondesign.aiga.org
+    category: "Arts, design, & architecture"
+
+  - id: frieze
+    name: "Frieze"
+    url: https://frieze.com
+    category: "Arts, design, & architecture"
+
+  - id: the-architectural-review
+    name: "The Architectural Review"
+    url: https://architectural-review.com
+    category: "Arts, design, & architecture"
+
+  - id: the-guardian-long-read
+    name: "The Guardian Long Read"
+    url: https://theguardian.com/news/series/the-long-read
+    category: "Society & narrative"
+
+  - id: the-atavist-magazine
+    name: "The Atavist Magazine"
+    url: https://magazine.atavist.com
+    category: "Society & narrative"
+
+  - id: harper-s-magazine
+    name: "Harper's Magazine"
+    url: https://harpers.org
+    category: "Society & narrative"
+
+  - id: coda-story
+    name: "Coda Story"
+    url: https://codastory.com
+    category: "Society & narrative"
+
+  - id: the-walrus
+    name: "The Walrus"
+    url: https://thewalrus.ca
+    category: "Society & narrative"
+
+  - id: the-sun-magazine
+    name: "The Sun Magazine"
+    url: https://thesunmagazine.org
+    category: "Society & narrative"
+
+  - id: longreads
+    name: "Longreads"
+    url: https://longreads.com
+    category: "Society & narrative"
+
+  - id: equator
+    name: "Equator"
+    url: https://equator.org
+    category: "Society & narrative"
+
+  - id: new-lines-magazine
+    name: "New Lines Magazine"
+    url: https://newlinesmag.com
+    category: "Society & narrative"
+
+  - id: boston-review
+    name: "Boston Review"
+    url: https://bostonreview.net
+    category: "Politics & economics"
+
+  - id: dissent
+    name: "Dissent"
+    url: https://dissentmagazine.org
+    category: "Politics & economics"
+
+  - id: new-left-review
+    name: "New Left Review"
+    url: https://newleftreview.org
+    category: "Politics & economics"
+
+  - id: phenomenal-world
+    name: "Phenomenal World"
+    url: https://phenomenalworld.org
+    category: "Politics & economics"
+
+  - id: foreign-affairs
+    name: "Foreign Affairs"
+    url: https://foreignaffairs.com
+    category: "Politics & economics"
+
+  - id: american-affairs
+    name: "American Affairs"
+    url: https://americanaffairsjournal.org
+    category: "Politics & economics"
+
+  - id: national-affairs
+    name: "National Affairs"
+    url: https://nationalaffairs.com
+    category: "Politics & economics"
+
+  - id: law-and-liberty
+    name: "Law & Liberty"
+    url: https://lawliberty.org
+    category: "Politics & economics"
+
+  - id: democracy-journal
+    name: "Democracy Journal"
+    url: https://democracyjournal.org
+    category: "Politics & economics"
+
+  - id: persuasion
+    name: "Persuasion"
+    url: https://persuasion.community
+    category: "Politics & economics"
+
+  - id: prospect
+    name: "Prospect"
+    url: https://prospectmagazine.co.uk
+    category: "Politics & economics"
+
+  - id: jacobin
+    name: "Jacobin"
+    url: https://jacobin.com
+    category: "Politics & economics"
+
+  - id: himal-southasian
+    name: "Himal Southasian"
+    url: https://himalmag.com
+    category: "India & South Asia"
+    subcategory: "India — politics & society"
+
+  - id: the-caravan
+    name: "The Caravan"
+    url: https://caravanmagazine.in
+    category: "India & South Asia"
+    subcategory: "India — politics & society"
+
+  - id: the-india-forum
+    name: "The India Forum"
+    url: https://theindiaforum.in
+    category: "India & South Asia"
+    subcategory: "India — politics & society"
+
+  - id: epw
+    name: "EPW"
+    url: https://epw.in
+    category: "India & South Asia"
+    subcategory: "India — politics & society"
+
+  - id: seminar
+    name: "Seminar"
+    url: https://india-seminar.com
+    category: "India & South Asia"
+    subcategory: "India — politics & society"
+
+  - id: frontline
+    name: "Frontline"
+    url: https://frontline.thehindu.com
+    category: "India & South Asia"
+    subcategory: "India — politics & society"
+
+  - id: the-juggernaut
+    name: "The Juggernaut"
+    url: https://thejuggernaut.com
+    category: "India & South Asia"
+    subcategory: "India — politics & society"
+
+  - id: people-s-archive-of-rural-india
+    name: "People's Archive of Rural India"
+    url: https://ruralindiaonline.org
+    category: "India & South Asia"
+    subcategory: "India — land, food, & culture"
+
+  - id: india-development-review
+    name: "India Development Review"
+    url: https://idronline.org
+    category: "India & South Asia"
+    subcategory: "India — land, food, & culture"
+
+  - id: article-14
+    name: "Article 14"
+    url: https://article-14.com
+    category: "India & South Asia"
+    subcategory: "India — politics & society"
+
+  - id: sahapedia
+    name: "Sahapedia"
+    url: https://sahapedia.org
+    category: "India & South Asia"
+    subcategory: "India — land, food, & culture"
+
+  - id: dawn-eos
+    name: "Dawn — Eos"
+    url: https://dawn.com/eos
+    category: "India & South Asia"
+    subcategory: "India — politics & society"
+
+  - id: open
+    name: "Open"
+    url: https://openthemagazine.com
+    category: "India & South Asia"
+    subcategory: "India — politics & society"
+
+  - id: swarajya
+    name: "Swarajya"
+    url: https://swarajyamag.com
+    category: "India & South Asia"
+    subcategory: "India — politics & society"
+
+  - id: theprint-fineprint
+    name: "ThePrint — FinePrint"
+    url: https://theprint.in/category/the-fineprint
+    category: "India & South Asia"
+    subcategory: "India — politics & society"
+
+  - id: eastmojo
+    name: "EastMojo"
+    url: https://eastmojo.com
+    category: "India & South Asia"
+    subcategory: "India — politics & society"
+
+  - id: lamjai
+    name: "Lamjai"
+    url: https://lamjai.in
+    category: "India & South Asia"
+    subcategory: "India — politics & society"
+
+  - id: fifty-two
+    name: "Fifty Two"
+    url: https://fiftytwo.in
+    category: "India & South Asia"
+    status: archived
+    note: "Likely paused — no 2026 stories"
+
+  - id: aeon-video
+    name: "Aeon Video"
+    url: https://aeon.co/videos
+    category: "Deep watches"
+    subcategory: "Documentaries & short films"
+
+  - id: psyche-films
+    name: "Psyche Films"
+    url: https://psyche.co/films
+    category: "Deep watches"
+    subcategory: "Documentaries & short films"
+
+  - id: nyt-op-docs
+    name: "NYT Op-Docs"
+    url: https://nytimes.com/op-docs
+    category: "Deep watches"
+    subcategory: "Documentaries & short films"
+
+  - id: short-of-the-week
+    name: "Short of the Week"
+    url: https://shortoftheweek.com
+    category: "Deep watches"
+    subcategory: "Documentaries & short films"
+
+  - id: field-of-vision
+    name: "Field of Vision"
+    url: https://fieldofvision.org
+    category: "Deep watches"
+    subcategory: "Documentaries & short films"
+
+  - id: guardian-documentaries
+    name: "Guardian Documentaries"
+    url: https://theguardian.com/news/series/guardian-documentaries
+    category: "Deep watches"
+    subcategory: "Documentaries & short films"
+
+  - id: national-film-board-of-canada
+    name: "National Film Board of Canada"
+    url: https://nfb.ca
+    category: "Deep watches"
+    subcategory: "Documentaries & short films"
+
+  - id: al-jazeera-witness
+    name: "Al Jazeera Witness"
+    url: https://aljazeera.com/program/witness
+    category: "Deep watches"
+    subcategory: "Documentaries & short films"
+
+  - id: pov-shorts
+    name: "POV Shorts (PBS)"
+    url: https://pbs.org/pov
+    category: "Deep watches"
+    subcategory: "Documentaries & short films"
+
+  - id: vimeo-staff-picks
+    name: "Vimeo Staff Picks"
+    url: https://vimeo.com/channels/staffpicks
+    category: "Deep watches"
+    subcategory: "Documentaries & short films"
+
+  - id: kurzgesagt
+    name: "Kurzgesagt"
+    url: https://youtube.com/@kurzgesagt
+    category: "Deep watches"
+    subcategory: "Video essays"
+    discovery: youtube
+
+  - id: 3blue1brown
+    name: "3Blue1Brown"
+    url: https://youtube.com/@3blue1brown
+    category: "Deep watches"
+    subcategory: "Video essays"
+    discovery: youtube
+
+  - id: philosophy-tube
+    name: "Philosophy Tube"
+    url: https://youtube.com/@PhilosophyTube
+    category: "Deep watches"
+    subcategory: "Video essays"
+    discovery: youtube
+
+  - id: then-and-now
+    name: "Then & Now"
+    url: https://youtube.com/@ThenNow
+    category: "Deep watches"
+    subcategory: "Video essays"
+    discovery: youtube
+
+  - id: lessons-from-the-screenplay
+    name: "Lessons from the Screenplay"
+    url: https://youtube.com/@LessonsfromtheScreenplay
+    category: "Deep watches"
+    subcategory: "Video essays"
+    discovery: youtube
+
+  - id: the-locavore
+    name: "The Locavore"
+    url: https://thelocavore.in
+    category: "India & South Asia"
+    subcategory: "India — land, food, & culture"
+
+  - id: down-to-earth
+    name: "Down To Earth"
+    url: https://downtoearth.org.in
+    category: "India & South Asia"
+    subcategory: "India — land, food, & culture"
+
+  - id: real-life
+    name: "Real Life"
+    url: https://reallifemag.com
+    category: "Society & narrative"
+    status: archived
+    note: "Closed 2022"
+
+  - id: grantland
+    name: "Grantland"
+    url: https://grantland.com
+    category: "Society & narrative"
+    status: archived
+    note: "Closed 2015"
+
+  - id: the-toast
+    name: "The Toast"
+    url: https://the-toast.net
+    category: "Literature & books"
+    status: archived
+    note: "Closed 2016"
+
+  - id: buzzfeed-news
+    name: "BuzzFeed News"
+    url: https://buzzfeednews.com
+    category: "Society & narrative"
+    status: archived
+    note: "Closed 2023"
+
+  - id: great-big-story
+    name: "Great Big Story"
+    url: https://youtube.com/@GreatBigStory
+    category: "Deep watches"
+    discovery: youtube
+    status: archived
+    note: "Closed 2020"
